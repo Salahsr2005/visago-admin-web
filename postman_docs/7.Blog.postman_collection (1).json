@@ -1,0 +1,716 @@
+{
+  "info": {
+    "_postman_id": "b57bae1d-d6e8-404b-a43f-5f3828b64030",
+    "name": "7.Blog",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52408390",
+    "_collection_link": "https://go.postman.co/collection/42709023-b57bae1d-d6e8-404b-a43f-5f3828b64030?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Blog Category",
+      "item": [
+        {
+          "name": "Create",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQ3NWFlMTc0LTFhYWQtNDAyMS1hMDhiLWY2NzU3NjIwNDI0ZSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3Mjc0Mzg2MCwiZXhwIjoxODA0MzAxNDYwfQ.0PPJRtpEE11w8fcyTGDgzRgkFMdI8uzM08xPluKOAVs",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{ \n    \"name\": \"Tech\",\n    \"slug\": \"tech2\",\n    \"description\": \"All tech stuff\",\n    \"colorHex\": \"#FF5733\",\n    \"icon\": \"tech-icon.png\",\n    \"sortOrder\": 1,\n    \"isActive\": true \n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{urlpc}}/blogs/category",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "category"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get All",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{urlpc}}/blogs/category",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "category"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Active",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{urlpc}}/blogs/category/active",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "category",
+                "active"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Inactive",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{urlpc}}/blogs/category/inactive",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "category",
+                "inactive"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get By ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{urlpc}}/blogs/category/c33bfaea-e6e6-45c9-95a5-297e379f0d4b",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "category",
+                "c33bfaea-e6e6-45c9-95a5-297e379f0d4b"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQ3NWFlMTc0LTFhYWQtNDAyMS1hMDhiLWY2NzU3NjIwNDI0ZSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3Mjc0Mzg2MCwiZXhwIjoxODA0MzAxNDYwfQ.0PPJRtpEE11w8fcyTGDgzRgkFMdI8uzM08xPluKOAVs",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{ \n    \"name\": \"Tech Updated\",\n     \"isActive\": false\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{urlpc}}/blogs/category/c33bfaea-e6e6-45c9-95a5-297e379f0d4b",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "category",
+                "c33bfaea-e6e6-45c9-95a5-297e379f0d4b"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Activate/Disactivate",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQ3NWFlMTc0LTFhYWQtNDAyMS1hMDhiLWY2NzU3NjIwNDI0ZSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3Mjc0Mzg2MCwiZXhwIjoxODA0MzAxNDYwfQ.0PPJRtpEE11w8fcyTGDgzRgkFMdI8uzM08xPluKOAVs",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [],
+            "url": {
+              "raw": "{{urlpc}}/blogs/category/c33bfaea-e6e6-45c9-95a5-297e379f0d4b/toggle",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "category",
+                "c33bfaea-e6e6-45c9-95a5-297e379f0d4b",
+                "toggle"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQ3NWFlMTc0LTFhYWQtNDAyMS1hMDhiLWY2NzU3NjIwNDI0ZSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3Mjc0Mzg2MCwiZXhwIjoxODA0MzAxNDYwfQ.0PPJRtpEE11w8fcyTGDgzRgkFMdI8uzM08xPluKOAVs",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{urlpc}}/blogs/category/c33bfaea-e6e6-45c9-95a5-297e379f0d4b",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "category",
+                "c33bfaea-e6e6-45c9-95a5-297e379f0d4b"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Blog Tags",
+      "item": [
+        {
+          "name": "Create",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQ3NWFlMTc0LTFhYWQtNDAyMS1hMDhiLWY2NzU3NjIwNDI0ZSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3Mjc0Mzg2MCwiZXhwIjoxODA0MzAxNDYwfQ.0PPJRtpEE11w8fcyTGDgzRgkFMdI8uzM08xPluKOAVs",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{ \n    \"name\": \"Tech\",\n    \"slug\": \"tech\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{urlpc}}/blogs/tags/",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "tags",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get All",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{urlpc}}/blogs/tags/",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "tags",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get By ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{urlpc}}/blogs/tags/bca2eea2-8f50-4f6a-92e5-f6ee8fb82a9f",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "tags",
+                "bca2eea2-8f50-4f6a-92e5-f6ee8fb82a9f"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQ3NWFlMTc0LTFhYWQtNDAyMS1hMDhiLWY2NzU3NjIwNDI0ZSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3Mjc0Mzg2MCwiZXhwIjoxODA0MzAxNDYwfQ.0PPJRtpEE11w8fcyTGDgzRgkFMdI8uzM08xPluKOAVs",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"New Name\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{urlpc}}/blogs/tags/bca2eea2-8f50-4f6a-92e5-f6ee8fb82a9f",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "tags",
+                "bca2eea2-8f50-4f6a-92e5-f6ee8fb82a9f"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQ3NWFlMTc0LTFhYWQtNDAyMS1hMDhiLWY2NzU3NjIwNDI0ZSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3Mjc0Mzg2MCwiZXhwIjoxODA0MzAxNDYwfQ.0PPJRtpEE11w8fcyTGDgzRgkFMdI8uzM08xPluKOAVs",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{urlpc}}/blogs/tags/bca2eea2-8f50-4f6a-92e5-f6ee8fb82a9f",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "tags",
+                "bca2eea2-8f50-4f6a-92e5-f6ee8fb82a9f"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Blog Post",
+      "item": [
+        {
+          "name": "Create",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQ3NWFlMTc0LTFhYWQtNDAyMS1hMDhiLWY2NzU3NjIwNDI0ZSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3Mjc0Mzg2MCwiZXhwIjoxODA0MzAxNDYwfQ.0PPJRtpEE11w8fcyTGDgzRgkFMdI8uzM08xPluKOAVs",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "title",
+                  "value": "first title",
+                  "type": "text",
+                  "uuid": "fc349fb6-e376-4cb1-8307-ef74218cc90a"
+                },
+                {
+                  "key": "slug",
+                  "value": "first slug",
+                  "type": "text",
+                  "uuid": "2a9db738-0a36-4f32-8987-e330275b55d4"
+                },
+                {
+                  "key": "categoryId",
+                  "value": "f23a7352-23b9-4fb5-a21d-643e8f4179fe",
+                  "type": "text",
+                  "uuid": "f7aedbb8-5b9a-458b-912c-a5c5d31bf216"
+                },
+                {
+                  "key": "content",
+                  "value": "[{\"label\":\"value\"}]",
+                  "type": "text",
+                  "uuid": "9a85a797-c22f-47bd-a052-9bc52d274ea1"
+                },
+                {
+                  "key": "coverImage",
+                  "type": "file",
+                  "uuid": "3e3e17a1-19ec-4bdd-857d-00004caaa8ba",
+                  "src": "/home/jalil/Documents/uni/2_2.jpeg"
+                },
+                {
+                  "key": "tagIds",
+                  "value": "[\"c9d4b60f-5ddf-45c7-afe3-9c0710590be9\"]",
+                  "type": "text",
+                  "uuid": "a2b3efd1-a9ec-4624-b8db-8231e4228be5"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{urlpc}}/blogs/posts/",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "posts",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get All",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{localurl}}/blogs/posts/",
+              "host": [
+                "{{localurl}}"
+              ],
+              "path": [
+                "blogs",
+                "posts",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get By ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{urlpc}}/blogs/posts/73aa9238-af21-4389-84e0-7ad0ff909ef5",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "posts",
+                "73aa9238-af21-4389-84e0-7ad0ff909ef5"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQ3NWFlMTc0LTFhYWQtNDAyMS1hMDhiLWY2NzU3NjIwNDI0ZSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3Mjc0Mzg2MCwiZXhwIjoxODA0MzAxNDYwfQ.0PPJRtpEE11w8fcyTGDgzRgkFMdI8uzM08xPluKOAVs",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "title",
+                  "value": "updated",
+                  "type": "text",
+                  "uuid": "59f3d9e7-7435-4da9-b3da-7caede452379"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{urlpc}}/blogs/posts/73aa9238-af21-4389-84e0-7ad0ff909ef5",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "posts",
+                "73aa9238-af21-4389-84e0-7ad0ff909ef5"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQ3NWFlMTc0LTFhYWQtNDAyMS1hMDhiLWY2NzU3NjIwNDI0ZSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3Mjc0Mzg2MCwiZXhwIjoxODA0MzAxNDYwfQ.0PPJRtpEE11w8fcyTGDgzRgkFMdI8uzM08xPluKOAVs",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{urlpc}}/blogs/posts/c1359629-7c76-462c-896e-9087342dd676",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "posts",
+                "c1359629-7c76-462c-896e-9087342dd676"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Blog Comment",
+      "item": [
+        {
+          "name": "Create for User",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc0ZTFiNTY3LWFhZWYtNDI3ZS1hZjE3LTg0MzllZDZjYmE5NyIsImVtYWlsIjoiYWphbGlsQHRlc3QuY29tIiwidHlwZSI6InVzZXIiLCJpYXQiOjE3NzI3OTU2MjksImV4cCI6MTc3MzQwMDQyOX0.mXdhm0sZFIyge46bWNvaauBDjH_yQKLKrOCyPoYtOMI",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"postId\": \"329df739-1375-4b15-9117-137faaccf4e9\",\n  \"content\": \"Very helpful post!\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{urlpc}}/blogs/comments/",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "comments",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get post comments",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{urlpc}}/blogs/comments/post/329df739-1375-4b15-9117-137faaccf4e9",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "comments",
+                "post",
+                "329df739-1375-4b15-9117-137faaccf4e9"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "User update his comment",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc0ZTFiNTY3LWFhZWYtNDI3ZS1hZjE3LTg0MzllZDZjYmE5NyIsImVtYWlsIjoiYWphbGlsQHRlc3QuY29tIiwidHlwZSI6InVzZXIiLCJpYXQiOjE3NzI3OTU2MjksImV4cCI6MTc3MzQwMDQyOX0.mXdhm0sZFIyge46bWNvaauBDjH_yQKLKrOCyPoYtOMI",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"content\" : \"new content\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{urlpc}}/blogs/comments/me/dfc9b168-a840-453e-b081-32b34913ddcf",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "comments",
+                "me",
+                "dfc9b168-a840-453e-b081-32b34913ddcf"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "User delete his comment",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc0ZTFiNTY3LWFhZWYtNDI3ZS1hZjE3LTg0MzllZDZjYmE5NyIsImVtYWlsIjoiYWphbGlsQHRlc3QuY29tIiwidHlwZSI6InVzZXIiLCJpYXQiOjE3NzI3OTU2MjksImV4cCI6MTc3MzQwMDQyOX0.mXdhm0sZFIyge46bWNvaauBDjH_yQKLKrOCyPoYtOMI",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{urlpc}}/blogs/comments/me/dfc9b168-a840-453e-b081-32b34913ddcf",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "comments",
+                "me",
+                "dfc9b168-a840-453e-b081-32b34913ddcf"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQ3NWFlMTc0LTFhYWQtNDAyMS1hMDhiLWY2NzU3NjIwNDI0ZSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3Mjc5NjIwMCwiZXhwIjoxODA0MzUzODAwfQ.hLCCdxJswY5ZrWeoL0CXROFHKApmhWRgU3oScrwIJIM",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{urlpc}}/blogs/comments/716dafef-cfc4-4cf1-a4c6-176aae69ac6a",
+              "host": [
+                "{{urlpc}}"
+              ],
+              "path": [
+                "blogs",
+                "comments",
+                "716dafef-cfc4-4cf1-a4c6-176aae69ac6a"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

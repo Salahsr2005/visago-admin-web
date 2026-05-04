@@ -1,0 +1,335 @@
+{
+  "info": {
+    "_postman_id": "20193705-5263-4700-be83-440f6c74c1eb",
+    "name": "4.User",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52408390",
+    "_collection_link": "https://go.postman.co/collection/42709023-20193705-5263-4700-be83-440f6c74c1eb?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "User",
+      "item": [
+        {
+          "name": "Register",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"ajalil1@test.com\",\n  \"password\": \"123456\",\n  \"firstName\": \"Jalil\",\n  \"lastName\": \"Test\",\n  \"phoneNumber\": \"213542551683\",\n  \"dateOfBirth\": \"2005-12-25\",\n  \"wilayaId\": \"ec5f5dc8-662a-4f29-a4b9-8666beda5a64\"  \n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{localurl}}/user/register",
+              "host": [
+                "{{localurl}}"
+              ],
+              "path": [
+                "user",
+                "register"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"ajalil1@test.com\",\n  \"password\": \"123456\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{localurl}}/user/login",
+              "host": [
+                "{{localurl}}"
+              ],
+              "path": [
+                "user",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Create Application",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImU3YjMzZmZmLTg4ZDktNGNlOC1iYjVjLWQ3ZmU4OTY4MjZmOSIsImVtYWlsIjoiYTEyamFsaWxAdGVzdC5jb20iLCJ0eXBlIjoidXNlciIsImlhdCI6MTc3MjIzNDE4OSwiZXhwIjoxNzcyODM4OTg5fQ.KBJfz6zr-wc_q2wifHdf3ZJfBYKa-oGd08BhyRS8KIA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "destinationId",
+                  "value": "f73c9989-c6aa-4b7c-baab-ba89359bf02f",
+                  "type": "text",
+                  "uuid": "8e5b2fec-76ab-4770-8671-06505544ddc6"
+                },
+                {
+                  "key": "feeNotes",
+                  "value": "Extra fee for urgent processing",
+                  "type": "text",
+                  "uuid": "6cec3b77-89a6-464d-95e8-9625062299d0"
+                },
+                {
+                  "key": "receiptOverrideNote",
+                  "value": "Override note example",
+                  "type": "text",
+                  "uuid": "9cad821d-40e8-4b6b-b620-7de9dda1944b"
+                },
+                {
+                  "key": "documents",
+                  "type": "file",
+                  "uuid": "fa489252-e5cc-4466-a2a0-a6b310e66633",
+                  "src": "/home/jalil/Documents/writing-practice_test_1_ielts_general_training_model_answers_1.pdf"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{localurl}}/application",
+              "host": [
+                "{{localurl}}"
+              ],
+              "path": [
+                "application"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "User applications",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjA0Nzc3NjFmLWJhMjgtNDhjZi04MmI1LTNlOTdiMzQ1YjFhZiIsImVtYWlsIjoiamFsaWwyQHRlc3QuY29tIiwidHlwZSI6InVzZXIiLCJpYXQiOjE3NzIxOTk5NDUsImV4cCI6MTc3MjgwNDc0NX0.rpa5o3fDEdlpoZzW1ZyNUZeLhMdnqIVD4S3JHqbzF94",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{localurl}}/user/me/applications",
+              "host": [
+                "{{localurl}}"
+              ],
+              "path": [
+                "user",
+                "me",
+                "applications"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Application By ID",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjA0Nzc3NjFmLWJhMjgtNDhjZi04MmI1LTNlOTdiMzQ1YjFhZiIsImVtYWlsIjoiamFsaWwyQHRlc3QuY29tIiwidHlwZSI6InVzZXIiLCJpYXQiOjE3NzIxOTk5NDUsImV4cCI6MTc3MjgwNDc0NX0.rpa5o3fDEdlpoZzW1ZyNUZeLhMdnqIVD4S3JHqbzF94",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{localurl}}/user/me/applications/90d799b2-56d7-4d1b-adae-ba088d783a9f",
+              "host": [
+                "{{localurl}}"
+              ],
+              "path": [
+                "user",
+                "me",
+                "applications",
+                "90d799b2-56d7-4d1b-adae-ba088d783a9f"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Create Receipt",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "applicationId",
+                  "value": "c93545c3-9ec3-4870-ae5c-017c31ae77d0",
+                  "type": "text",
+                  "uuid": "1ce5adf2-794c-4ccf-a3d0-57e862d43e3a"
+                },
+                {
+                  "key": "receipt",
+                  "type": "file",
+                  "uuid": "1bbf671d-cfa4-4387-8cf9-5055973f35f3",
+                  "src": "/home/jalil/Documents/writing-practice_test_1_ielts_general_training_model_answers_1.pdf"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{localurl}}/receipt",
+              "host": [
+                "{{localurl}}"
+              ],
+              "path": [
+                "receipt"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Favourite posts",
+      "item": [
+        {
+          "name": "Add Favourite",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhZmE5YWNkLWQ5NTQtNDQxZi1hNjgwLTAyNTdlNGRhOTlmNiIsImVtYWlsIjoiYWphbGlsMUB0ZXN0LmNvbSIsInR5cGUiOiJ1c2VyIiwiaWF0IjoxNzczNDM4MDIyLCJleHAiOjE3NzQwNDI4MjJ9.0FKqx_Mrctt8Mr21r_azozpgI6UswDZ5orsapsR-vqY",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{localurl}}/favourite/e1aee567-1391-4ce5-86d8-331e9b85861b",
+              "host": [
+                "{{localurl}}"
+              ],
+              "path": [
+                "favourite",
+                "e1aee567-1391-4ce5-86d8-331e9b85861b"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get All",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhZmE5YWNkLWQ5NTQtNDQxZi1hNjgwLTAyNTdlNGRhOTlmNiIsImVtYWlsIjoiYWphbGlsMUB0ZXN0LmNvbSIsInR5cGUiOiJ1c2VyIiwiaWF0IjoxNzczNDM4MDIyLCJleHAiOjE3NzQwNDI4MjJ9.0FKqx_Mrctt8Mr21r_azozpgI6UswDZ5orsapsR-vqY",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{localurl}}/favourite",
+              "host": [
+                "{{localurl}}"
+              ],
+              "path": [
+                "favourite"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get By ID",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhZmE5YWNkLWQ5NTQtNDQxZi1hNjgwLTAyNTdlNGRhOTlmNiIsImVtYWlsIjoiYWphbGlsMUB0ZXN0LmNvbSIsInR5cGUiOiJ1c2VyIiwiaWF0IjoxNzczNDM4MDIyLCJleHAiOjE3NzQwNDI4MjJ9.0FKqx_Mrctt8Mr21r_azozpgI6UswDZ5orsapsR-vqY",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{localurl}}/favourite/e1aee567-1391-4ce5-86d8-331e9b85861b",
+              "host": [
+                "{{localurl}}"
+              ],
+              "path": [
+                "favourite",
+                "e1aee567-1391-4ce5-86d8-331e9b85861b"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Remove from favourite",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhZmE5YWNkLWQ5NTQtNDQxZi1hNjgwLTAyNTdlNGRhOTlmNiIsImVtYWlsIjoiYWphbGlsMUB0ZXN0LmNvbSIsInR5cGUiOiJ1c2VyIiwiaWF0IjoxNzczNDM4MDIyLCJleHAiOjE3NzQwNDI4MjJ9.0FKqx_Mrctt8Mr21r_azozpgI6UswDZ5orsapsR-vqY",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{localurl}}/favourite/e1aee567-1391-4ce5-86d8-331e9b85861b",
+              "host": [
+                "{{localurl}}"
+              ],
+              "path": [
+                "favourite",
+                "e1aee567-1391-4ce5-86d8-331e9b85861b"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

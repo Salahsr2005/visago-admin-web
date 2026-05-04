@@ -1,0 +1,140 @@
+{
+  "info": {
+    "_postman_id": "2639d101-a509-4477-9942-7f6bf915301b",
+    "name": "5.Application",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52408390",
+    "_collection_link": "https://go.postman.co/collection/42709023-2639d101-a509-4477-9942-7f6bf915301b?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get All",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{localurl}}/application",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "application"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get By ID",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQ3NWFlMTc0LTFhYWQtNDAyMS1hMDhiLWY2NzU3NjIwNDI0ZSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3MjIyNTE3NSwiZXhwIjoxODAzNzgyNzc1fQ.nWlHmr322YKK7NbcvIf4u0VzCLIy4KaOub7gwd4L7hU",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{localurl}}/application/7a9d3034-572d-4663-90d3-87a534a5e51e",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "application",
+            "7a9d3034-572d-4663-90d3-87a534a5e51e"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Receipt Upload Status",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Get By Reference Code",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQ3NWFlMTc0LTFhYWQtNDAyMS1hMDhiLWY2NzU3NjIwNDI0ZSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3MjIwMzU1NSwiZXhwIjoxODAzNzYxMTU1fQ.50kZMmGcnd60MCBdQnRRtupM-GpRc-xwHRJMylqrMvo",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{localurl}}/application/ref/9DLII3CBQZ",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "application",
+            "ref",
+            "9DLII3CBQZ"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Aprove",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQ3NWFlMTc0LTFhYWQtNDAyMS1hMDhiLWY2NzU3NjIwNDI0ZSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3MjIyNTE3NSwiZXhwIjoxODAzNzgyNzc1fQ.nWlHmr322YKK7NbcvIf4u0VzCLIy4KaOub7gwd4L7hU",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "url": {
+          "raw": "{{localurl}}/application/c93545c3-9ec3-4870-ae5c-017c31ae77d0/approve",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "application",
+            "c93545c3-9ec3-4870-ae5c-017c31ae77d0",
+            "approve"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{localurl}}/application/b3cebd54-bd90-4dcb-b40c-f7b8f27f1aba",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "application",
+            "b3cebd54-bd90-4dcb-b40c-f7b8f27f1aba"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

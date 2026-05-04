@@ -1,0 +1,142 @@
+{
+  "info": {
+    "_postman_id": "08c20601-73d4-4830-83a8-a35e438a00ca",
+    "name": "6.Receipt",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52408390",
+    "_collection_link": "https://go.postman.co/collection/42709023-08c20601-73d4-4830-83a8-a35e438a00ca?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get By ID",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImU3YjMzZmZmLTg4ZDktNGNlOC1iYjVjLWQ3ZmU4OTY4MjZmOSIsImVtYWlsIjoiYTEyamFsaWxAdGVzdC5jb20iLCJ0eXBlIjoidXNlciIsImlhdCI6MTc3MjIzNDE4OSwiZXhwIjoxNzcyODM4OTg5fQ.KBJfz6zr-wc_q2wifHdf3ZJfBYKa-oGd08BhyRS8KIA",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{localurl}}/receipt/9e3e857d-27a8-4b28-9674-4a61e39e596c",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "receipt",
+            "9e3e857d-27a8-4b28-9674-4a61e39e596c"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get By The application ID",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImU3YjMzZmZmLTg4ZDktNGNlOC1iYjVjLWQ3ZmU4OTY4MjZmOSIsImVtYWlsIjoiYTEyamFsaWxAdGVzdC5jb20iLCJ0eXBlIjoidXNlciIsImlhdCI6MTc3MjIzNDE4OSwiZXhwIjoxNzcyODM4OTg5fQ.KBJfz6zr-wc_q2wifHdf3ZJfBYKa-oGd08BhyRS8KIA",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{localurl}}/receipt/application/c93545c3-9ec3-4870-ae5c-017c31ae77d0",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "receipt",
+            "application",
+            "c93545c3-9ec3-4870-ae5c-017c31ae77d0"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Verify",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQ3NWFlMTc0LTFhYWQtNDAyMS1hMDhiLWY2NzU3NjIwNDI0ZSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3MjIyNTE3NSwiZXhwIjoxODAzNzgyNzc1fQ.nWlHmr322YKK7NbcvIf4u0VzCLIy4KaOub7gwd4L7hU",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"status\": \"verified\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{localurl}}/receipt/9e3e857d-27a8-4b28-9674-4a61e39e596c",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "receipt",
+            "9e3e857d-27a8-4b28-9674-4a61e39e596c"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Reject",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQ3NWFlMTc0LTFhYWQtNDAyMS1hMDhiLWY2NzU3NjIwNDI0ZSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3MjIyNTE3NSwiZXhwIjoxODAzNzgyNzc1fQ.nWlHmr322YKK7NbcvIf4u0VzCLIy4KaOub7gwd4L7hU",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"status\": \"rejected\",\n  \"rejectionReason\": \"Payment amount mismatch\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{localurl}}/receipt/9e3e857d-27a8-4b28-9674-4a61e39e596c",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "receipt",
+            "9e3e857d-27a8-4b28-9674-4a61e39e596c"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

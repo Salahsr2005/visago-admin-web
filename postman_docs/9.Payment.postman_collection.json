@@ -1,0 +1,170 @@
+{
+  "info": {
+    "_postman_id": "778d2327-a8df-4d4f-85be-0752c8c28418",
+    "name": "9.Payment",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52408390",
+    "_collection_link": "https://go.postman.co/collection/42709023-778d2327-a8df-4d4f-85be-0752c8c28418?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Create",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{localurl}}/payments",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "payments"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get All",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQwNThkYmUwLWY3ODUtNGExZC04Y2E0LWYwNmU0MzNiNzQzNSIsImVtYWlsIjoic3VwZXJAYWRtaW4uY29tIiwicm9sZSI6InN1cGVyX2FkbWluIiwiaWF0IjoxNzc3MDYwMTU4LCJleHAiOjE4MDg2MTc3NTh9.G1OwMUsHd9pXONp9FF2-GvopLcFnxf7vvAtyivnrVg8",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{localurl}}//payments",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "",
+            "payments"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get By Id",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQwNThkYmUwLWY3ODUtNGExZC04Y2E0LWYwNmU0MzNiNzQzNSIsImVtYWlsIjoic3VwZXJAYWRtaW4uY29tIiwicm9sZSI6InN1cGVyX2FkbWluIiwiaWF0IjoxNzc3MDYwMTU4LCJleHAiOjE4MDg2MTc3NTh9.G1OwMUsHd9pXONp9FF2-GvopLcFnxf7vvAtyivnrVg8",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{localurl}}//payments/:id",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "",
+            "payments",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQwNThkYmUwLWY3ODUtNGExZC04Y2E0LWYwNmU0MzNiNzQzNSIsImVtYWlsIjoic3VwZXJAYWRtaW4uY29tIiwicm9sZSI6InN1cGVyX2FkbWluIiwiaWF0IjoxNzc3MDYwMTU4LCJleHAiOjE4MDg2MTc3NTh9.G1OwMUsHd9pXONp9FF2-GvopLcFnxf7vvAtyivnrVg8",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"amount\": 2000,\n  \"currency\": \"DZD\",\n  \"notes\": \"Updated payment after correction\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{localurl}}//payments/:id",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "",
+            "payments",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQwNThkYmUwLWY3ODUtNGExZC04Y2E0LWYwNmU0MzNiNzQzNSIsImVtYWlsIjoic3VwZXJAYWRtaW4uY29tIiwicm9sZSI6InN1cGVyX2FkbWluIiwiaWF0IjoxNzc3MDYwMTU4LCJleHAiOjE4MDg2MTc3NTh9.G1OwMUsHd9pXONp9FF2-GvopLcFnxf7vvAtyivnrVg8",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{localurl}}//payments/:id",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "",
+            "payments",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "info": {
+    "_postman_id": "d308cd60-36bd-4ddf-a62f-55497a0bbeb2",
+    "name": "2.Service Type",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52408390",
+    "_collection_link": "https://go.postman.co/collection/42709023-d308cd60-36bd-4ddf-a62f-55497a0bbeb2?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Create",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQwNThkYmUwLWY3ODUtNGExZC04Y2E0LWYwNmU0MzNiNzQzNSIsImVtYWlsIjoic3VwZXJAYWRtaW4uY29tIiwicm9sZSI6InN1cGVyX2FkbWluIiwiaWF0IjoxNzc3MTI5NjAyLCJleHAiOjE4MDg2ODcyMDJ9.aBbFoCIfKVGvf1YMdz1z_x7unQ2PdjMXoNZKTU4cVQE",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "\"name\"",
+              "value": " \"Visa Application1\",",
+              "type": "text"
+            },
+            {
+              "key": "\"slug\"",
+              "value": " \"visa-application1\",",
+              "type": "text"
+            },
+            {
+              "key": "\"description\"",
+              "value": " \"Apply for visa\",",
+              "type": "text"
+            },
+            {
+              "key": "\"icon\"",
+              "value": " \"visa.png\",",
+              "type": "text"
+            },
+            {
+              "key": "\"colorHex\"",
+              "value": " \"#FF5733\",",
+              "type": "text"
+            },
+            {
+              "key": "\"defaultRequiredDocs\"",
+              "value": " { \"passport\": true, \"photo\": true },",
+              "type": "text"
+            },
+            {
+              "key": "\"defaultTimeline\"",
+              "value": " { \"steps\": [\"submit\", \"verify\", \"approve\"] },",
+              "type": "text"
+            },
+            {
+              "key": "\"defaultFeeAmount\"",
+              "value": " 3000,",
+              "type": "text"
+            },
+            {
+              "key": "\"defaultFeeCurrency\"",
+              "value": " \"DZD\",",
+              "type": "text"
+            },
+            {
+              "key": "\"defaultFeeNotes\"",
+              "value": " \"Pay at office\",",
+              "type": "text"
+            },
+            {
+              "key": "\"defaultDaysMin\"",
+              "value": " 3,",
+              "type": "text"
+            },
+            {
+              "key": "\"defaultDaysMax\"",
+              "value": " 7,",
+              "type": "text"
+            },
+            {
+              "key": "\"isActive\"",
+              "value": " true,",
+              "type": "text"
+            },
+            {
+              "key": "\"sortOrder\"",
+              "value": " 1",
+              "type": "text"
+            },
+            {
+              "key": "image",
+              "type": "file",
+              "uuid": "da563258-95a1-4e34-bec1-368923a4be98",
+              "src": "/home/jalil/Documents/uni/2_2.jpeg"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{localurl}}/service",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "service"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get All",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQwNGI0NDkzLWEwM2UtNDc2MC04NWQ1LWQ4OTg4NzNmYTAxNSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3MjAwNTYxMCwiZXhwIjoxNzcyMDM0NDEwfQ.A4UaPpnTynid1l9vYfnDozrBiw0Ju4CNEtOVGSjvcck",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Visa Application\",\n  \"slug\": \"visa-application\",\n  \"description\": \"Apply for visa\",\n  \"icon\": \"visa.png\",\n  \"colorHex\": \"#FF5733\",\n  \"defaultRequiredDocs\": { \"passport\": true, \"photo\": true },\n  \"defaultTimeline\": { \"steps\": [\"submit\", \"verify\", \"approve\"] },\n  \"defaultFeeAmount\": 3000,\n  \"defaultFeeCurrency\": \"DZD\",\n  \"defaultFeeNotes\": \"Pay at office\",\n  \"defaultDaysMin\": 3,\n  \"defaultDaysMax\": 7,\n  \"isActive\": true,\n  \"sortOrder\": 1\n}"
+        },
+        "url": {
+          "raw": "{{localurl}}/service?active=true",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "service"
+          ],
+          "query": [
+            {
+              "key": "active",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get By Id",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQwNGI0NDkzLWEwM2UtNDc2MC04NWQ1LWQ4OTg4NzNmYTAxNSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3MjAwNTYxMCwiZXhwIjoxNzcyMDM0NDEwfQ.A4UaPpnTynid1l9vYfnDozrBiw0Ju4CNEtOVGSjvcck",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Visa Application\",\n  \"slug\": \"visa-application\",\n  \"description\": \"Apply for visa\",\n  \"icon\": \"visa.png\",\n  \"colorHex\": \"#FF5733\",\n  \"defaultRequiredDocs\": { \"passport\": true, \"photo\": true },\n  \"defaultTimeline\": { \"steps\": [\"submit\", \"verify\", \"approve\"] },\n  \"defaultFeeAmount\": 3000,\n  \"defaultFeeCurrency\": \"DZD\",\n  \"defaultFeeNotes\": \"Pay at office\",\n  \"defaultDaysMin\": 3,\n  \"defaultDaysMax\": 7,\n  \"isActive\": true,\n  \"sortOrder\": 1\n}"
+        },
+        "url": {
+          "raw": "{{localurl}}/service/4a055033-0bc8-46bb-8c49-991dac9154f7",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "service",
+            "4a055033-0bc8-46bb-8c49-991dac9154f7"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "List destinations for a service",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQwNGI0NDkzLWEwM2UtNDc2MC04NWQ1LWQ4OTg4NzNmYTAxNSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3MjAzMzI5NCwiZXhwIjoxODAzNTkwODk0fQ.FWEu0ocUrO0fsNKzTgxx_Xm5ypS8JV2P2AeWcCvsU34",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{localurl}}/service/f4297cb6-0d8f-4061-a231-4d9c3e84bd68/destinations",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "service",
+            "f4297cb6-0d8f-4061-a231-4d9c3e84bd68",
+            "destinations"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQwNGI0NDkzLWEwM2UtNDc2MC04NWQ1LWQ4OTg4NzNmYTAxNSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3MjAwNTYxMCwiZXhwIjoxNzcyMDM0NDEwfQ.A4UaPpnTynid1l9vYfnDozrBiw0Ju4CNEtOVGSjvcck",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n      \"colorHex\": \"#FF5732\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{localurl}}/service/4a055033-0bc8-46bb-8c49-991dac9154f7",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "service",
+            "4a055033-0bc8-46bb-8c49-991dac9154f7"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Toggle-switch-active",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQwNGI0NDkzLWEwM2UtNDc2MC04NWQ1LWQ4OTg4NzNmYTAxNSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3MjAwNTYxMCwiZXhwIjoxNzcyMDM0NDEwfQ.A4UaPpnTynid1l9vYfnDozrBiw0Ju4CNEtOVGSjvcck",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "url": {
+          "raw": "{{localurl}}/service/4a055033-0bc8-46bb-8c49-991dac9154f7/toggle-active",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "service",
+            "4a055033-0bc8-46bb-8c49-991dac9154f7",
+            "toggle-active"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQwNGI0NDkzLWEwM2UtNDc2MC04NWQ1LWQ4OTg4NzNmYTAxNSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3MjAwNTYxMCwiZXhwIjoxNzcyMDM0NDEwfQ.A4UaPpnTynid1l9vYfnDozrBiw0Ju4CNEtOVGSjvcck",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{localurl}}/service/4a055033-0bc8-46bb-8c49-991dac9154f7",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "service",
+            "4a055033-0bc8-46bb-8c49-991dac9154f7"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

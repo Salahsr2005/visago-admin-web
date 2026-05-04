@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap');
+
+* {
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 25% 91%;
+    --foreground: 222 47% 11%;
+
+    --card: 210 33% 95%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 210 33% 95%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 25% 91%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 210 20% 88%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 210 33% 95%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 20% 82%;
+    --input: 210 20% 82%;
+    --ring: 217 91% 60%;
+
+    --radius: 1.25rem;
+
+    --sidebar-background: 210 33% 95%;
+    --sidebar-foreground: 215 16% 47%;
+    --sidebar-primary: 217 91% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 25% 91%;
+    --sidebar-accent-foreground: 222 47% 11%;
+    --sidebar-border: 210 20% 82%;
+    --sidebar-ring: 217 91% 60%;
+
+    /* Clay-specific tokens */
+    --clay-surface: #eef2f6;
+    --clay-base: #dde6ee;
+    --clay-text-primary: #0f172a;
+    --clay-text-secondary: #64748b;
+    --clay-gradient-primary: linear-gradient(135deg, #3B82F6, #1D4ED8);
+    --clay-gradient-danger: linear-gradient(135deg, #EF4444, #B91C1C);
+    --clay-gradient-success: linear-gradient(135deg, #22C55E, #16A34A);
+    --clay-gradient-amber: linear-gradient(135deg, #F59E0B, #D97706);
+    --clay-gradient-purple: linear-gradient(135deg, #8B5CF6, #6D28D9);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--clay-base);
+    color: var(--clay-text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  .clay-text-secondary {
+    color: var(--clay-text-secondary);
+  }
+
+  .gradient-primary {
+    background: var(--clay-gradient-primary);
+  }
+
+  .gradient-danger {
+    background: var(--clay-gradient-danger);
+  }
+
+  .gradient-success {
+    background: var(--clay-gradient-success);
+  }
+
+  .gradient-amber {
+    background: var(--clay-gradient-amber);
+  }
+
+  .gradient-purple {
+    background: var(--clay-gradient-purple);
+  }
+
+  .clay-surface {
+    background: var(--clay-surface);
+  }
+
+  .clay-base {
+    background: var(--clay-base);
+  }
+}

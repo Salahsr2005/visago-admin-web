@@ -1,0 +1,345 @@
+{
+  "info": {
+    "_postman_id": "66e16464-ba98-4e01-983f-79b93c737100",
+    "name": "3.Destination",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52408390",
+    "_collection_link": "https://go.postman.co/collection/42709023-66e16464-ba98-4e01-983f-79b93c737100?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Create",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhNTc2NzgyLWRjMTQtNDQ2MS1iNWI0LWMwNWI4YzY4ZGVjMCIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3Mjc5Njg4NywiZXhwIjoxODA0MzU0NDg3fQ.KvF6z7o7wB2IT-DRdCv_IA2lObtENOb5hrzZZy6pBPY",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"country\": \"Morocco\",\n  \"serviceTypeId\": \"9e6f0af8-5ddb-4f53-bda8-499bcd37ccc3\",\n  \"receiptTriggerMode\": \"after_approval\",\n  \"requiredDocs\": { \"passport\": true },\n  \"timelineMilestones\": { \"step1\": \"submitted\", \"step2\": \"approved\" },\n  \"feeAmount\": 150,\n  \"feeCurrency\": \"DZD\",\n  \"feeNotes\": \"Priority processing\",\n  \"daysMin\": 3,\n  \"daysMax\": 7,\n  \"uploadEnabled\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{localurl}}/destination",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "destination"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get All",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQwNGI0NDkzLWEwM2UtNDc2MC04NWQ1LWQ4OTg4NzNmYTAxNSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3MjAzMzI5NCwiZXhwIjoxODAzNTkwODk0fQ.FWEu0ocUrO0fsNKzTgxx_Xm5ypS8JV2P2AeWcCvsU34",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{localurl}}/destination?active=true",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "destination"
+          ],
+          "query": [
+            {
+              "key": "active",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get By Id",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQwNGI0NDkzLWEwM2UtNDc2MC04NWQ1LWQ4OTg4NzNmYTAxNSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3MjAzNTQxOSwiZXhwIjoxODAzNTkzMDE5fQ.UKgMl3gSAPYYaQjuYrtI8QRnHHxfm2Q0E6CfqogmmEU",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{localurl}}/destination/6fc3e99d-9679-4944-9131-d41ed04ab9d0",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "destination",
+            "6fc3e99d-9679-4944-9131-d41ed04ab9d0"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQwNGI0NDkzLWEwM2UtNDc2MC04NWQ1LWQ4OTg4NzNmYTAxNSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3MjAzNTMzNCwiZXhwIjoxODAzNTkyOTM0fQ.SgQR3LVlfVTzQfNi-8U74TN-DxgUHGowG3aa1WTFbLk",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"country\": \"Morocco2\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{localurl}}/destination/6fc3e99d-9679-4944-9131-d41ed04ab9d0",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "destination",
+            "6fc3e99d-9679-4944-9131-d41ed04ab9d0"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Toggle document upload",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQwNGI0NDkzLWEwM2UtNDc2MC04NWQ1LWQ4OTg4NzNmYTAxNSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3MjAzNTQxOSwiZXhwIjoxODAzNTkzMDE5fQ.UKgMl3gSAPYYaQjuYrtI8QRnHHxfm2Q0E6CfqogmmEU",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "url": {
+          "raw": "{{localurl}}/destination/6fc3e99d-9679-4944-9131-d41ed04ab9d0/toggle-upload",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "destination",
+            "6fc3e99d-9679-4944-9131-d41ed04ab9d0",
+            "toggle-upload"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update required documents",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQwNGI0NDkzLWEwM2UtNDc2MC04NWQ1LWQ4OTg4NzNmYTAxNSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3MjAzNTQxOSwiZXhwIjoxODAzNTkzMDE5fQ.UKgMl3gSAPYYaQjuYrtI8QRnHHxfm2Q0E6CfqogmmEU",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"requiredDocs\": { \"passport\": true, \"visa\": false ,\"jalil\" : true}\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{localurl}}/destination/6fc3e99d-9679-4944-9131-d41ed04ab9d0/required-docs",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "destination",
+            "6fc3e99d-9679-4944-9131-d41ed04ab9d0",
+            "required-docs"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update timeline milestones",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQwNGI0NDkzLWEwM2UtNDc2MC04NWQ1LWQ4OTg4NzNmYTAxNSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3MjAzNTQxOSwiZXhwIjoxODAzNTkzMDE5fQ.UKgMl3gSAPYYaQjuYrtI8QRnHHxfm2Q0E6CfqogmmEU",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"timelineMilestones\": { \"step1\": \"submitted\", \"step2\": \"reviewed\", \"step3\": \"approved\" }\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{localurl}}/destination/6fc3e99d-9679-4944-9131-d41ed04ab9d0/timeline",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "destination",
+            "6fc3e99d-9679-4944-9131-d41ed04ab9d0",
+            "timeline"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update fee and processing time",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQwNGI0NDkzLWEwM2UtNDc2MC04NWQ1LWQ4OTg4NzNmYTAxNSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3MjAzNTQxOSwiZXhwIjoxODAzNTkzMDE5fQ.UKgMl3gSAPYYaQjuYrtI8QRnHHxfm2Q0E6CfqogmmEU",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"feeAmount\": 250.00,\n  \"feeCurrency\": \"USD\",\n  \"feeNotes\": \"Express service\",\n  \"daysMin\": 1,\n  \"daysMax\": 3\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{localurl}}/destination/6fc3e99d-9679-4944-9131-d41ed04ab9d0/fee",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "destination",
+            "6fc3e99d-9679-4944-9131-d41ed04ab9d0",
+            "fee"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete a destination",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQwNGI0NDkzLWEwM2UtNDc2MC04NWQ1LWQ4OTg4NzNmYTAxNSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3MjAzNTQxOSwiZXhwIjoxODAzNTkzMDE5fQ.UKgMl3gSAPYYaQjuYrtI8QRnHHxfm2Q0E6CfqogmmEU",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{localurl}}/destination/66237d0c-ade4-4b0c-963e-815679671f46",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "destination",
+            "66237d0c-ade4-4b0c-963e-815679671f46"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get effective destination config",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQwNGI0NDkzLWEwM2UtNDc2MC04NWQ1LWQ4OTg4NzNmYTAxNSIsImVtYWlsIjoiYWRtaW5AdmlzYWdvLmNvbSIsInJvbGUiOiJzdXBlcl9hZG1pbiIsImlhdCI6MTc3MjAzNTQxOSwiZXhwIjoxODAzNTkzMDE5fQ.UKgMl3gSAPYYaQjuYrtI8QRnHHxfm2Q0E6CfqogmmEU",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{localurl}}/destination/6fc3e99d-9679-4944-9131-d41ed04ab9d0/effective-config",
+          "host": [
+            "{{localurl}}"
+          ],
+          "path": [
+            "destination",
+            "6fc3e99d-9679-4944-9131-d41ed04ab9d0",
+            "effective-config"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
