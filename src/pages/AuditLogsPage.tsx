@@ -33,8 +33,8 @@ interface AuditLog {
   actorId: string;
   actorRole: string;
   actorEmail?: string;
-  details: any;
-  ipAddress?: string;
+  metadata?: any;
+  ip?: string;
   userAgent?: string;
   createdAt: string;
 }
@@ -337,10 +337,10 @@ const AuditLogsPage: React.FC = () => {
                     <td className="px-4 py-3">
                       <div className="flex items-center gap-2">
                         <div className="w-8 h-8 rounded-full bg-[#EDEBE9] flex items-center justify-center text-[12px] font-bold text-[#0078D4]">
-                          {log.actorEmail?.[0].toUpperCase() || 'A'}
+                          {(log.actorEmail || log.metadata?.userEmail || 'A')[0].toUpperCase()}
                         </div>
                         <div className="flex flex-col">
-                          <span className="text-[13px] font-bold text-[#323130]">{log.actorEmail || 'غير معروف'}</span>
+                          <span className="text-[13px] font-bold text-[#323130]">{log.actorEmail || log.metadata?.userEmail || 'غير معروف'}</span>
                           <span className="text-[10px] text-[#605E5C] font-mono">{log.actorId?.substring(0, 8) || '...'}...</span>
                         </div>
                       </div>
@@ -453,7 +453,7 @@ const AuditLogsPage: React.FC = () => {
                   <MapPin size={14} />
                   <span className="text-[11px] font-bold">عنوان IP</span>
                 </div>
-                <p className="text-[13px] font-mono font-bold text-[#323130]">{selectedLog?.ipAddress || 'غير متوفر'}</p>
+                <p className="text-[13px] font-mono font-bold text-[#323130]">{selectedLog?.ip || 'غير متوفر'}</p>
               </div>
             </div>
 
@@ -491,7 +491,7 @@ const AuditLogsPage: React.FC = () => {
                 <span>بيانات العملية (JSON)</span>
                 <button 
                   onClick={() => {
-                    navigator.clipboard.writeText(JSON.stringify(selectedLog?.details, null, 2));
+                    navigator.clipboard.writeText(JSON.stringify(selectedLog?.metadata, null, 2));
                     showClayToast('success', 'تم نسخ البيانات');
                   }}
                   className="text-[10px] text-[#0078D4] hover:underline"
@@ -501,7 +501,7 @@ const AuditLogsPage: React.FC = () => {
               </h4>
               <div className="bg-[#252423] rounded-[6px] p-4 overflow-auto max-h-[250px] dir-ltr">
                 <pre className="text-[12px] text-[#D1D1D1] font-mono leading-relaxed">
-                  {JSON.stringify(selectedLog?.details, null, 2)}
+                  {JSON.stringify(selectedLog?.metadata, null, 2)}
                 </pre>
               </div>
             </div>

@@ -1,4 +1,4 @@
-const BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:3000';
+export const BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:3000';
 
 export class ApiError extends Error {
   status: number;
@@ -182,5 +182,25 @@ export const api = {
     create: (data: any) => api.post('/transactions', data),
     update: (id: string, data: any) => api.put(`/transactions/${id}`, data),
     delete: (id: string) => api.delete(`/transactions/${id}`),
+  },
+
+  receipts: {
+    getById: (id: string) => api.get(`/receipt/${id}`),
+    getByApplicationId: (applicationId: string) => api.get(`/receipt/application/${applicationId}`),
+    verify: (id: string) => api.patch(`/receipt/${id}`, { status: 'verified' }),
+    reject: (id: string, reason: string) => api.patch(`/receipt/${id}`, { status: 'rejected', rejectionReason: reason }),
+  },
+
+  payments: {
+    getAll: (params: any = {}) => {
+      const query = new URLSearchParams(
+        Object.entries(params).filter(([_, v]) => v !== undefined && v !== null && v !== '').map(([k, v]) => [k, String(v)])
+      ).toString();
+      return apiFetch(`/payments${query ? `?${query}` : ''}`);
+    },
+    getById: (id: string) => apiFetch(`/payments/${id}`),
+    create: (data: any) => api.post('/payments', data),
+    update: (id: string, data: any) => api.put(`/payments/${id}`, data),
+    delete: (id: string) => api.delete(`/payments/${id}`),
   },
 };

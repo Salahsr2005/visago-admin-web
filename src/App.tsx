@@ -12,7 +12,6 @@ import ServicesPage from "./pages/ServicesPage";
 import DestinationsPage from "./pages/DestinationsPage";
 import ApplicationsPage from "./pages/ApplicationsPage";
 import ReceiptsPage from "./pages/ReceiptsPage";
-import RegisterPage from "./pages/RegisterPage";
 import BlogPage from "./pages/BlogPage";
 import AdminsPage from "./pages/AdminsPage";
 import AuditLogsPage from "./pages/AuditLogsPage";
@@ -50,7 +49,6 @@ const App = () => (
           <Route path="/companies" element={<ProtectedRoute><CompaniesPage /></ProtectedRoute>} />
           <Route path="/departments" element={<ProtectedRoute><DepartmentsPage /></ProtectedRoute>} />
           <Route path="/transactions" element={<ProtectedRoute><TransactionsPage /></ProtectedRoute>} />
-          <Route path="/register" element={<ProtectedRoute><RegisterPage /></ProtectedRoute>} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
